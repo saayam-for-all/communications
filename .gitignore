@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+venv/
+env/
+.venv/
+
+# Test artifacts
+.pytest_cache/
+
+# Local environment variables
+.env
+
+.idea/
+.DS_Store
